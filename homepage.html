@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang = "en">
+
+    <head>
+        <meta charset = "utf-8"/>
+        <meta name = "viewport" content = "width=device-width", initial-scale = 1/>
+        <title> Pratyush's Personal Hompage!</title> <!-- title that also appears in search results -->
+        <meta name = "description" content = "About me, hobbies, and links."/>
+    </head>
+
+    <body> <!--visible part of the code-->
+        <header>
+            <h1>Hi, I'm Pratyush!</h1>
+            <!-- <h2>Testing</h2> -->
+            <p><em>I'm new to this frontend stuff :D</em></p>
+            <nav>
+                <ul>
+                    <li><a href = "#about">About</a></li> <!--clicking on it on the webpage does a GET request (unless # is provided)-->
+                    <li><a href = "#hobbies">Hobbies</a></li>
+                    <li><a href = "#links">Links</a></li>
+                    <li><a href = "#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <hr />
+        </header>
+
+        <main>
+            <section id = "about">
+                <h2>About Me</h2>
+                <p>
+                    I am beginner java backend developer that's trying out frontend for the first time! Currently working on <strong>HTML</strong>.
+                </p>
+                <p>
+                    Trying out different commands!
+                </p>
+            </section>
+
+            <section id = "hobbies">
+                <h2>Hobbies</h2>
+                <p>
+                    Here's some things that I enjoy doing:
+                </p>
+                <ul>
+                    <li>Playing Table Tennis</li>
+                    <li>Working with Java</li>
+                    <li>Playing video games</li>
+                </ul>
+                <p>
+                    Here are things that I would love to work on:
+                </p>
+                <ul>
+                    <li>React prerequisites</li>
+                    <li>DSA practice</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Simple Table</h2>
+                <p>A tiny table of goals:</p>
+                <table border = "1">
+                    <thead>
+                        <tr>
+                            <th>Goal</th>
+                            <th>Status</th>
+                            <th>Target Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Learn HTML</td>
+                            <td>Ongoing</td>
+                            <td>02/09/2025</td>
+                        </tr>
+                        <tr>
+                            <td>Practice DSA</td>
+                            <td>Paused</td>
+                            <td>Till the end of times</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section id = "links">
+                <h2>My links/socials</h2>
+                <p>
+                    This is where you can know more about me!
+                </p>
+                <ul>
+                    <li><a href = "https://github.com/ItsPratyush" target = "_blank" rel = "noreferrer">Github</a></li>
+                    <li><a href = "https://leetcode.com/u/warungasepratyush" target = "_blank" rel = "noreferrer">Leetcode</a></li>
+                    <li><a href = "mailto:warungasepratyush@gmail.com">Email</a></li>
+                </ul>
+            </section>
+
+            <section id = "contact">
+                <h2>Contact</h2>
+                <p>Best way to reach me is via <a href = "mailto:warungasepratyush@gmail.com">email</a>.</p>
+                <address>
+                    Nashik, Maharashtra.
+                </address>
+            </section>
+        </main>
+
+        <footer>
+           <hr />
+           <p>&copy; <span id = "year"></span> Pratyush Warungase</p>
+           <p><a href = "#top">Back to the top!</a></p>
+        </footer>
+
+        <script>
+            document.getElementById('year').textContent = new Date().getFullYear();
+        </script>
+
+    </body>
+</html>
